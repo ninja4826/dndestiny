@@ -1,14 +1,14 @@
 {
-  "id": "dnd5e",
-  "title": "Dungeons & Dragons Fifth Edition",
-  "description": "A system for playing the fifth edition of the world's most popular role-playing game in the Foundry Virtual Tabletop environment.",
-  "version": "5.3.3",
+  "id": "dndestiny1e",
+  "title": "Dungeons & Destiny 1st Edition",
+  "description": "A system for playing Dungeons & Destiny in the Foundry Virtual Tabletop Environment.",
+  "version": "1.0.0",
   "compatibility": {
     "minimum": "13.347",
     "verified": "14"
   },
-  "url": "https://github.com/foundryvtt/dnd5e/",
-  "manifest": "https://raw.githubusercontent.com/foundryvtt/dnd5e/master/system.json",
+  "url": "https://github.com/ninja4826/dndestiny/",
+  "manifest": "https://raw.githubusercontent.com/ninja4826/dndestiny/master/system.json",
   "download": "https://github.com/foundryvtt/dnd5e/releases/download/release-5.3.3/dnd5e-release-5.3.3.zip",
   "authors": [
     {
